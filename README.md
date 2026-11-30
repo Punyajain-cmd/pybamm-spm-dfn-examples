@@ -1,4 +1,4 @@
-# My-PyBaMM-Codes
+# pybamm-spm-dfn-examples
 
 Scripts written while learning [PyBaMM](https://pybamm.org) (Python Battery Mathematical Modelling): building and solving the Single Particle Model (SPM) and Doyle-Fuller-Newman (DFN) model, comparing models, changing parameter sets, running experiments, and writing custom ODE/PDE models.
 
